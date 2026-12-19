@@ -1,1 +1,2 @@
-Hello from main version A
+Hello from conflict resolve version 
+
